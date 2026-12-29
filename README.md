@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Koryzk&fontColor=ffffff&fontSize=48" alt="Krazyn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Krazyn&fontColor=ffffff&fontSize=48" alt="Krazyn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Mathematics+%7C+Physics+%7C+Computer+Science;Crypto+%26+Blockchain;Quantitative+finance+%26+simulations" alt="Fields of interest" />
 
