@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Koryzk&fontColor=ffffff&fontSize=48" alt="Koryzk" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Koryzk&fontColor=ffffff&fontSize=48" alt="Krazyn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Mathematics+%7C+Physics+%7C+Computer+Science;Crypto+%26+Blockchain;Quantitative+finance+%26+simulations" alt="Fields of interest" />
 
@@ -8,7 +8,7 @@
 
 ```text
 ┌─ BLOCK #0 ─ GENESIS ─────────────────────────┐
-  miner     : Koryzk
+  miner     : Krazyn
   prev_hash : 0x0000000000000000
   data      : "Model, simulate, verify."
   status    : learning...
@@ -17,7 +17,7 @@
 
 ## 👋 About me
 
-I'm Koryzk, a beginner programmer drawn to **mathematics, physics and computer science**, with a focus on crypto, blockchain and quantitative finance.
+I'm Krazyn, a beginner programmer drawn to **mathematics, physics and computer science**, with a focus on crypto, blockchain and quantitative finance.
 
 Self-taught side quests: chemistry, geopolitics and, now and then, economics.
 
